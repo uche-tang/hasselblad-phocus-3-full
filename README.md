@@ -62,3 +62,4 @@ Build a session template with your own naming rule and sharpening defaults. Set 
 Hasselblad and Phocus are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Interface details and available tools depend on the version you run.
 
 <!-- m:940801ee89 -->
+
